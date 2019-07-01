@@ -1,6 +1,6 @@
 # Инструментарий
 
-## Git [github.com](https://github.com/)
+## Git [github.com](https://github.com/) - система контроля версий
 - регистрируемся на сайте
 - ставим себе на машину `git` [Linux/Mac/Windows](https://git-scm.com/downloads) или [Windows](https://gitforwindows.org/)
 - читаем [инструкцию по установке](https://www.atlassian.com/git/tutorials/install-git#windows)  
@@ -15,8 +15,19 @@ Windows:
 - иногда заказчик работает не с `github`, а с битбакет: полезно иметь навык работы и с ним тоже
 - настройте SSH-ключи  
 
-## Консоль  
+## Консоль (Запуск и отладка)
 - [Cmder (Windows)](https://cmder.net/)
 - [Far Manager (Windows)](https://www.farmanager.com/download.php?l=ru)
 - либо запускайте в проводнике с правами администратора PowerShell или [cmd](https://os-helper.ru/windows-10/kak-otkryt-komandnuyu-stroku-ot-imeni-administratora.html)
+
+## IDE (Редактор кода)
+- [~MS VisualStudio CE~](https://visualstudio.microsoft.com/ru/vs/community/?rr=https%3A%2F%2Fwww.google.com%2F) (много весит, не ставим пока)   
+- можно найти редактор в онлайне вида: [https://dotnetfiddle.net/] или [https://rextester.com/]   
+Обязательно (для Python, PHP и JS):   
+* [MS Visual Studio Code](https://code.visualstudio.com/) (Выбор редакции)  
+* или [Atom](https://ide.atom.io/)
+* или [Sublime Text](https://www.sublimetext.com/3)
+
+## [Trello](https://trello.com/)
+- здесь мы будем отмечать прогресс по работам  
 
