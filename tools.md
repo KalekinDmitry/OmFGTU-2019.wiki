@@ -2,7 +2,7 @@
 
 ## [Git](https://github.com/)
 - регистрируемся на сайте
-- ставим себе на машину git [Linux](https://git-scm.com/downloads) или [Windows](https://gitforwindows.org/])
+- ставим себе на машину git [Linux/Mac/Windows](https://git-scm.com/downloads) или [Windows](https://gitforwindows.org/)
 - читаем [инструкцию по установке](https://www.atlassian.com/git/tutorials/install-git#windows)
 Windows:  
 - запоминаем свой пароль менеджером паролей (винды или git)   
