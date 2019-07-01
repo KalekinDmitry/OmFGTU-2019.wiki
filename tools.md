@@ -1,9 +1,9 @@
 # Инструментарий
 
-## [Git][https://github.com/]
+## [Git](https://github.com/)
 - регистрируемся на сайте
 - ставим себе на машину git [Linux](https://git-scm.com/downloads) или [Windows](https://gitforwindows.org/])
 - читаем [инструкцию по установке](https://www.atlassian.com/git/tutorials/install-git#windows)
-Windows:
+Windows:  
 - запоминаем свой пароль менеджером паролей (винды или git)   
 - обязательно прописываем **[переменные окружения](http://qaru.site/questions/220706/how-to-add-a-folder-to-path-environment-variable-in-windows-10-with-screenshots)** - нас интересует **PATH** для вашего установленного `git.exe`
