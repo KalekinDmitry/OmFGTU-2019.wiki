@@ -23,6 +23,7 @@ Windows:
 ## IDE (Редактор кода)
 - [~MS VisualStudio CE~](https://visualstudio.microsoft.com/ru/vs/community/?rr=https%3A%2F%2Fwww.google.com%2F) (много весит, не ставим пока)   
 - можно найти редактор в онлайне вида: [https://dotnetfiddle.net/] или [https://rextester.com/]   
+
 Обязательно (для Python, PHP и JS):   
 * [MS Visual Studio Code](https://code.visualstudio.com/) (Выбор редакции)  
 * или [Atom](https://ide.atom.io/)
