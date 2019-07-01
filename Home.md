@@ -5,5 +5,5 @@
 Вас ожидают основы языков `Python`, `PHP`, `Go`, `JavaScript`, углубленное изучение фреймворков для построения веб-приложений, REST-API сервисов и приложений с микросервисной архитектурой.  
 
 Вам потребуется:  
-* [Инструментарий](https://github.com/KalekinDmitry/OmFGTU-2019/wiki/tools)
+* [Инструментарий](https://github.com/KalekinDmitry/OmFGTU-2019/wiki/00.-%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B9)
 
