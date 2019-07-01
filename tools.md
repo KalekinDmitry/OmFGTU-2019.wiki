@@ -14,3 +14,9 @@ Windows:
 ## ~[BitBucket](https://bitbucket.org)~ (Факультатив)  
 - иногда заказчик работает не с `github`, а с битбакет: полезно иметь навык работы и с ним тоже
 - настройте SSH-ключи  
+
+## Консоль  
+- [Cmder (Windows)](https://cmder.net/)
+- [Far Manager (Windows)](https://www.farmanager.com/download.php?l=ru)
+- либо запускайте в проводнике с правами администратора PowerShell или [cmd](https://os-helper.ru/windows-10/kak-otkryt-komandnuyu-stroku-ot-imeni-administratora.html)
+
