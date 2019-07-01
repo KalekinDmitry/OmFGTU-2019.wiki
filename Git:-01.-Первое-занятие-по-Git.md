@@ -1,4 +1,4 @@
-## Изучаем основные команды git  
+## Структура занятия с git  
 — клонировать себе (`git clone ...`)  
 — сохранить изменения  (`git commit -am 'я сохранил'`)  
 — скопировать себе изменения из удалённого репозитория, из ветки master (`git pull origin master`)  
@@ -7,6 +7,9 @@
 — создать ветку под задачу `git checkout -b novaya_vetka` и внести туда изменения
 — переключиться на ветку мастер `git checkout master`  
 — слить изменения из новой ветки в мастер `git merge novaya_vetka`  
+
+## Где взять и как поставить Git  
+* Раздел [Инструментарий](https://github.com/KalekinDmitry/OmFGTU-2019/wiki/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B9)
 
 ## Литература
 * [Конспект 1](https://ancatmara.gitbooks.io/digital-literacy/chapter1.html])  
